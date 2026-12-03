@@ -1,0 +1,30 @@
+Know File names:
+
+    Start {
+        H: Home,
+        L: Loading,
+        P: Portfolio,
+        F: Freelance
+    }
+
+
+
+http://localhost:3001/api/users/register
+http://localhost:3002/api/users/register
+
+{
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "password123"
+}
+
+
+{
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "password": "password456"
+}
+
+
+
+bache process
