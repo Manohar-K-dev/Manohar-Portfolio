@@ -36,7 +36,7 @@ const PProjects = () => {
           </div>
           <a
             href="/portfolio/projects"
-            className="absolute right-0 bottom-0 z-10 text-violet-800 px-4 py-2 rounded-full cursor-pointer flex gap-2 items-center hover:underline text-sm"
+            className="absolute right-0 bottom-0 z-10 text-violet-800 px-4 py-2 rounded-full cursor-pointer flex gap-2 items-center md:hover:underline text-sm"
           >
             <p>View All</p>
             <ExternalLink size={12} />
@@ -90,7 +90,7 @@ const PProjects = () => {
                 <a
                   href="https://luxe-main.onrender.com"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>Live Demo</p>
                   <ExternalLink size={14} />
@@ -98,7 +98,7 @@ const PProjects = () => {
                 <a
                   href="https://github.com/Manohar-K-dev/luxe-ecommerce"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>GitHub</p>
                   <SiGithub />
@@ -149,7 +149,7 @@ const PProjects = () => {
                 <a
                   href="https://chat-com-xi.vercel.app"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>Live Demo</p>
                   <ExternalLink size={14} />
@@ -157,7 +157,7 @@ const PProjects = () => {
                 <a
                   href="https://github.com/Manohar-K-dev/chat-com"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>GitHub</p>
                   <SiGithub />
@@ -212,7 +212,7 @@ const PProjects = () => {
                 <a
                   href="https://resumeflow-ai.onrender.com"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>Live Demo</p>
                   <ExternalLink size={14} />
@@ -220,7 +220,7 @@ const PProjects = () => {
                 <a
                   href="https://github.com/Manohar-K-dev/ResumeFlow"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>GitHub</p>
                   <SiGithub />
@@ -271,7 +271,7 @@ const PProjects = () => {
                 <a
                   href="https://vaanilai-v1.netlify.app"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>Live Demo</p>
                   <ExternalLink size={14} />
@@ -279,7 +279,7 @@ const PProjects = () => {
                 <a
                   href="https://github.com/Manohar-K-dev/Vaanilai"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>GitHub</p>
                   <SiGithub />
@@ -330,7 +330,7 @@ const PProjects = () => {
                 <a
                   href="https://pixelqr.onrender.com"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>Live Demo</p>
                   <ExternalLink size={14} />
@@ -338,7 +338,7 @@ const PProjects = () => {
                 <a
                   href="https://github.com/Manohar-K-dev/pixelqr-qr-generator"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>GitHub</p>
                   <SiGithub />
@@ -393,7 +393,7 @@ const PProjects = () => {
                 <a
                   href="https://gymfluencer-swart.vercel.app"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>Live Demo</p>
                   <ExternalLink size={14} />
@@ -401,7 +401,7 @@ const PProjects = () => {
                 <a
                   href="https://github.com/Manohar-K-dev/GymFluencer"
                   target="_blank"
-                  className="flex gap-2 hover:text-black cursor-pointer"
+                  className="flex gap-2 md:hover:text-black cursor-pointer"
                 >
                   <p>GitHub</p>
                   <SiGithub />

@@ -126,14 +126,14 @@ const PAbout = () => {
               <a
                 href="/Manohar_Resume.pdf"
                 download
-                className="border border-gray-600 rounded-lg px-4 py-2 text-sm flex items-center gap-2 cursor-pointer hover:text-white hover:bg-amber-400 transition-all duration-300 ease-out hover:scale-105"
+                className="border border-gray-600 rounded-lg px-4 py-2 text-sm flex items-center gap-2 cursor-pointer md:hover:text-white md:hover:bg-amber-400 transition-all duration-300 ease-out md:hover:scale-105"
               >
                 <Download size={16} />
                 Resume
               </a>
               <Link
                 to="#contact"
-                className="border border-gray-600 rounded-lg px-4 py-2 text-sm flex items-center gap-2 cursor-pointer hover:text-white hover:bg-amber-400 transition-all duration-300 ease-out hover:scale-105"
+                className="border border-gray-600 rounded-lg px-4 py-2 text-sm flex items-center gap-2 cursor-pointer md:hover:text-white md:hover:bg-amber-400 transition-all duration-300 ease-out md:hover:scale-105"
               >
                 <Mail size={16} />
                 Contact

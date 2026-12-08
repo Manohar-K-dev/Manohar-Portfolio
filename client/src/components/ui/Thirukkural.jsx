@@ -247,7 +247,7 @@ function Thirukkural() {
               <button
                 type="button"
                 onClick={() => setShowMeaning(false)}
-                className="shrink-0 text-gray-400 hover:text-amber-400 duration-200"
+                className="shrink-0 text-gray-400 md:hover:text-amber-400 duration-200"
                 aria-label="Close meaning"
               >
                 <X size={20} />

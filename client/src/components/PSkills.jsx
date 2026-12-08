@@ -148,7 +148,7 @@ const PSkills = () => {
                 {/* Previous Button */}
                 <button
                   onClick={() => scrollSkills(frontendSkillsRef, -1)}
-                  className="absolute left-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 hover:scale-110 transition"
+                  className="absolute left-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 md:hover:scale-110 transition"
                 >
                   <ChevronLeft size={22} />
                 </button>
@@ -160,52 +160,52 @@ const PSkills = () => {
                 >
                   <div className="flex gap-4 text-shadow-sm">
                     {/* HTML5 */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Html5 size={32} />
                       <h1 className="text-sm text-gray-800">HTML5</h1>
                     </div>
                     {/* CSS3 */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Css3 size={32} />
                       <h1 className="text-sm text-gray-800">CSS3</h1>
                     </div>
                     {/* JavaScript */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Javascript size={32} />
                       <h1 className="text-sm text-gray-800">JavaScript</h1>
                     </div>
                     {/* ReactJS */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <_React size={32} />
                       <h1 className="text-sm text-gray-800">ReactJS</h1>
                     </div>
                     {/* NextJS */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <NextjsIcon size={32} />
                       <h1 className="text-sm text-gray-800">NEXTJS</h1>
                     </div>
                     {/* Tailwind CSS */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <TailwindIcon size={32} />
                       <h1 className="text-sm text-gray-800">Tailwind CSS</h1>
                     </div>
                     {/* Bootstrap */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Bootstrap size={32} />
                       <h1 className="text-sm text-gray-800">Bootstrap</h1>
                     </div>
                     {/* Context API */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Workflow className="text-teal-600" />
                       <h1 className="text-sm text-gray-800">Context API</h1>
                     </div>
                     {/* React Router */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <ReactRouter size={32} />
                       <h1 className="text-sm text-gray-800">React Router</h1>
                     </div>
                     {/* Vite */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Vite size={32} />
                       <h1 className="text-sm text-gray-800">Vite</h1>
                     </div>
@@ -214,7 +214,7 @@ const PSkills = () => {
                 {/* Next Button */}
                 <button
                   onClick={() => scrollSkills(frontendSkillsRef, 1)}
-                  className="absolute right-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 hover:scale-110 transition"
+                  className="absolute right-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 md:hover:scale-110 transition"
                 >
                   <ChevronRight size={22} />
                 </button>
@@ -239,7 +239,7 @@ const PSkills = () => {
                 {/* Previous Button */}
                 <button
                   onClick={() => scrollSkills(backendSkillsRef, -1)}
-                  className="absolute left-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 hover:scale-110 transition"
+                  className="absolute left-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 md:hover:scale-110 transition"
                 >
                   <ChevronLeft size={22} />
                 </button>
@@ -251,49 +251,49 @@ const PSkills = () => {
                 >
                   <div className="flex gap-4 text-shadow-sm">
                     {/* NodeJS */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <NodejsIcon size={32} />
                       <h1 className="text-sm text-gray-800">NodeJS</h1>
                     </div>
                     {/* Express.js */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Express size={32} />
                       <h1 className="text-sm text-gray-800">Express.js</h1>
                     </div>
                     {/* MongoDB */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <MongodbIcon size={32} />
                       <h1 className="text-sm text-gray-800">MongoDB</h1>
                     </div>
                     {/* Stripe */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Stripe size={32} />
                       <h1 className="text-sm text-gray-800">Stripe</h1>
                     </div>
                     {/* Socket.IO */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Socketio size={32} />
                       <h1 className="text-sm text-gray-800">Socket.IO</h1>
                     </div>
                     {/* JWT (Authentication) */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <JwtIcon size={32} />
                       <h1 className="text-sm text-gray-800">
                         JWT (Authentication)
                       </h1>
                     </div>
                     {/* Google OAuth */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <GoogleIcon size={32} />
                       <h1 className="text-sm text-gray-800">Google OAuth</h1>
                     </div>
                     {/* REST APIs */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Braces className="text-violet-600" />
                       <h1 className="text-sm text-gray-800">REST APIs</h1>
                     </div>
                     {/* Multer */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <CloudUpload className="text-blue-600" />
                       <h1 className="text-sm text-gray-800">Multer</h1>
                     </div>
@@ -302,7 +302,7 @@ const PSkills = () => {
                 {/* Next Button */}
                 <button
                   onClick={() => scrollSkills(backendSkillsRef, 1)}
-                  className="absolute right-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 hover:scale-110 transition"
+                  className="absolute right-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 md:hover:scale-110 transition"
                 >
                   <ChevronRight size={22} />
                 </button>
@@ -327,7 +327,7 @@ const PSkills = () => {
                 {/* Previous Button */}
                 <button
                   onClick={() => scrollSkills(toolsSkillsRef, -1)}
-                  className="absolute left-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 hover:scale-110 transition"
+                  className="absolute left-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 md:hover:scale-110 transition"
                 >
                   <ChevronLeft size={22} />
                 </button>
@@ -339,32 +339,32 @@ const PSkills = () => {
                 >
                   <div className="flex gap-4 text-shadow-sm">
                     {/* Git */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <GitIcon size={32} />
                       <h1 className="text-sm text-gray-800">Git</h1>
                     </div>
                     {/* GitHub */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <GithubIcon size={32} />
                       <h1 className="text-sm text-gray-800">GitHub</h1>
                     </div>
                     {/* Postman */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <PostmanIcon size={32} />
                       <h1 className="text-sm text-gray-800">Postman</h1>
                     </div>
                     {/* npm */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <NpmIcon size={32} />
                       <h1 className="text-sm text-gray-800">npm</h1>
                     </div>
                     {/* VS Code */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <VisualStudioCode size={32} />
                       <h1 className="text-sm text-gray-800">VS Code</h1>
                     </div>
                     {/* Figma */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Figma size={32} />
                       <h1 className="text-sm text-gray-800">Figma</h1>
                     </div>
@@ -373,7 +373,7 @@ const PSkills = () => {
                 {/* Next Button */}
                 <button
                   onClick={() => scrollSkills(toolsSkillsRef, 1)}
-                  className="absolute right-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 hover:scale-110 transition"
+                  className="absolute right-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 md:hover:scale-110 transition"
                 >
                   <ChevronRight size={22} />
                 </button>
@@ -398,7 +398,7 @@ const PSkills = () => {
                 {/* Previous Button */}
                 <button
                   onClick={() => scrollSkills(cloudSkillsRef, -1)}
-                  className="absolute left-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 hover:scale-110 transition"
+                  className="absolute left-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 md:hover:scale-110 transition"
                 >
                   <ChevronLeft size={22} />
                 </button>
@@ -410,32 +410,32 @@ const PSkills = () => {
                 >
                   <div className="flex gap-4 text-shadow-sm">
                     {/* AWS */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <Aws size={32} />
                       <h1 className="text-sm text-gray-800">AWS</h1>
                     </div>
                     {/* Google Cloud */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <GoogleCloud size={32} />
                       <h1 className="text-sm text-gray-800">Google Cloud</h1>
                     </div>
                     {/* SEO */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <ChartNoAxesCombined className="text-green-600" />
                       <h1 className="text-sm text-gray-800">SEO</h1>
                     </div>
                     {/* Cloudinary */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <CloudinaryIcon size={32} />
                       <h1 className="text-sm text-gray-800">Cloudinary</h1>
                     </div>
                     {/* Vercel */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <VercelIcon size={32} />
                       <h1 className="text-sm text-gray-800">Vercel</h1>
                     </div>
                     {/* Render */}
-                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 hover:scale-105 transition shadow-sm">
+                    <div className="skill-card shrink-0 cursor-default flex gap-4 items-center rounded-lg bg-white p-2 md:hover:scale-105 transition shadow-sm">
                       <SiRender size={32} />
                       <h1 className="text-sm text-gray-800">Render</h1>
                     </div>
@@ -444,7 +444,7 @@ const PSkills = () => {
                 {/* Next Button */}
                 <button
                   onClick={() => scrollSkills(cloudSkillsRef, 1)}
-                  className="absolute right-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 hover:scale-110 transition"
+                  className="absolute right-0 z-10 cursor-pointer flex items-center justify-center rounded-full bg-gray-200 p-1 md:hover:scale-110 transition"
                 >
                   <ChevronRight size={22} />
                 </button>

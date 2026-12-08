@@ -52,23 +52,23 @@ const PFooter = () => {
                             <div className="w-8 border-t-2 border-amber-400"></div>
                         </div>
                         <div className='space-y-4 text-shadow-sm text-sm text-white/70'>
-                            <a href="#home" className='flex gap-1 hover:ml-2 hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
+                            <a href="#home" className='flex gap-1 md:hover:ml-2 md:hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
                                 <ChevronRight size={20} />
                                 <h1>Home</h1>
                             </a>
-                            <a href="#about" className='flex gap-1 hover:ml-2 hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
+                            <a href="#about" className='flex gap-1 md:hover:ml-2 md:hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
                                 <ChevronRight size={20} />
                                 <h1>About</h1>
                             </a>
-                            <a href="#skills" className='flex gap-1 hover:ml-2 hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
+                            <a href="#skills" className='flex gap-1 md:hover:ml-2 md:hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
                                 <ChevronRight size={20} />
                                 <h1>Skills</h1>
                             </a>
-                            <a href="#projects" className='flex gap-1 hover:ml-2 hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
+                            <a href="#projects" className='flex gap-1 md:hover:ml-2 md:hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
                                 <ChevronRight size={20} />
                                 <h1>Projects</h1>
                             </a>
-                            <a href="#contact" className='flex gap-1 hover:ml-2 hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
+                            <a href="#contact" className='flex gap-1 md:hover:ml-2 md:hover:text-amber-600 duration-300 shadow-[0_4px_25px_rgba(0,0,0,0.05)]'>
                                 <ChevronRight size={20} />
                                 <h1>Contact</h1>
                             </a>
@@ -80,15 +80,15 @@ const PFooter = () => {
                             <div className="w-8 border-t-2 border-amber-400"></div>
                         </div>
                         <div className='space-y-4 text-shadow-sm text-sm text-white/70'>
-                            <a href="/Manohar_Resume.pdf" download className='flex gap-2 hover:ml-2 hover:text-amber-600 duration-300'>
+                            <a href="/Manohar_Resume.pdf" download className='flex gap-2 md:hover:ml-2 md:hover:text-amber-600 duration-300'>
                                 <Download size={20} />
                                 <h1>Resume</h1>
                             </a>
-                            <a href="" className='flex gap-2 hover:ml-2 hover:text-amber-600 duration-300'>
+                            <a href="" className='flex gap-2 md:hover:ml-2 md:hover:text-amber-600 duration-300'>
                                 <FileDown size={20} />
                                 <h1>Certificate</h1>
                             </a>
-                            <a href="/freelance" className='flex gap-2 hover:ml-2 hover:text-amber-600 duration-300'>
+                            <a href="/freelance" className='flex gap-2 md:hover:ml-2 md:hover:text-amber-600 duration-300'>
                                 <ExternalLink size={20} />
                                 <h1>Freelance</h1>
                             </a>
@@ -110,20 +110,20 @@ const PFooter = () => {
                 <div className='h-28 pointer-events-none select-none'>
                     <img src="/paint.png" alt="paint" className='h-full' />
                 </div>
-                <button target="_blank" className='flex items-center gap-2 bg-amber-400 px-8 py-4 text-sm font-semibold text-shadow-sm rounded-lg w-fit text-black cursor-pointer hover:bg-amber-600 duration-300' onClick={() => window.location.href = 'mailto:mano.manohar.dev@gmail.com'}>
+                <button target="_blank" className='flex items-center gap-2 bg-amber-400 px-8 py-4 text-sm font-semibold text-shadow-sm rounded-lg w-fit text-black cursor-pointer md:hover:bg-amber-600 duration-300' onClick={() => window.location.href = 'mailto:mano.manohar.dev@gmail.com'}>
                     <p>Get in Touch</p>
                     <ArrowRight size={18} />
                 </button>
             </div>
             <div className='flex justify-between items-center text-xs border-t border-gray-800 pt-8 text-shadow-sm'>
-                <h1>© {new Date().getFullYear()} <a href="https://www.linkedin.com/in/manohar--k" target="_blank" rel="noopener noreferrer" className='text-amber-400 hover:text-amber-600'>Manohar.</a> All rights reserved.</h1>
+                <h1>© {new Date().getFullYear()} <a href="https://www.linkedin.com/in/manohar--k" target="_blank" rel="noopener noreferrer" className='text-amber-400 md:hover:text-amber-600'>Manohar.</a> All rights reserved.</h1>
                 <div className='flex gap-2'>
                     <Heart className='text-violet-400' size={16} />
                     <p>Crafted with passion & purpose</p>
                 </div>
-                <div className='flex items-center gap-2 hover:text-amber-600 duration-300 cursor-pointer group' onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-                    <div className='border border-gray-600 shadow-sm rounded-full p-1 group-hover:border-amber-600 duration-300'>
-                        <ArrowUp className='text-violet-400 group-hover:text-amber-600 duration-300' size={16} />
+                <div className='flex items-center gap-2 md:hover:text-amber-600 duration-300 cursor-pointer group' onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+                    <div className='border border-gray-600 shadow-sm rounded-full p-1 md:group-hover:border-amber-600 duration-300'>
+                        <ArrowUp className='text-violet-400 md:group-hover:text-amber-600 duration-300' size={16} />
                     </div>
                     <p>Back to top</p>
                 </div>

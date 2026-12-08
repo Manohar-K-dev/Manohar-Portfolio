@@ -43,8 +43,9 @@ const PFloatNavbar = () => {
       }`}
       </style>
 
+      {/* Tab & Laptop View */}
       <nav
-        className="hidden sm:flex justify-center gap-4 px-5 md:px-8 py-5 fixed left-1/2 z-50 border-dashed border-gray-300/50 border-2 rounded-full shadow-[0px_7px_29px_0px_rgba(100,100,111,0.2)] text-gray-700 backdrop-blur-md bg-white/50"
+        className="hidden md:flex justify-center gap-4 px-5 md:px-8 py-5 fixed left-1/2 z-50 border-dashed border-gray-300/50 border-2 rounded-full shadow-[0px_7px_29px_0px_rgba(100,100,111,0.2)] text-gray-700 backdrop-blur-md bg-white/50"
         style={{
           animation: "floatY 5s ease-in-out infinite",
         }}
@@ -53,10 +54,28 @@ const PFloatNavbar = () => {
           <Link
             to={item.href}
             key={item.label}
-            className={`group flex items-center gap-2 px-1.5 md:px-3 py-1 rounded-full hover:bg-gray-100/50 ${location.pathname === item.href ? "text-amber-400" : ""}`}
+            className={`group flex items-center gap-2 px-1.5 md:px-3 py-1 rounded-full md:hover:bg-gray-100/50 ${location.pathname === item.href ? "text-amber-400" : ""}`}
           >
-            <item.Icon className="size-4 transition-transform duration-300 group-hover:scale-110" />
-            <span className="overflow-hidden whitespace-nowrap max-w-0 opacity-0 -translate-x-1.5 transition-all duration-500 group-hover:max-w-[120px] group-hover:opacity-100 group-hover:translate-x-0 text-sm">
+            <item.Icon className="size-4 transition-transform duration-300 md:group-hover:scale-110" />
+            <span className="overflow-hidden whitespace-nowrap max-w-0 opacity-0 -translate-x-1.5 transition-all duration-500 md:group-hover:max-w-[120px] md:group-hover:opacity-100 md:group-hover:translate-x-0 text-sm">
+              {item.label}
+            </span>
+          </Link>
+        ))}
+      </nav>
+
+      {/* Mobile View */}
+      <nav
+        className="flex md:hidden justify-center gap-2 p-4 fixed bottom-0 z-1000 border-dashed border-gray-300/50 border-2 rounded-full shadow-[0px_7px_29px_0px_rgba(100,100,111,0.2)] text-gray-700 backdrop-blur-md bg-white/50"
+      >
+        {items.map((item) => (
+          <Link
+            to={item.href}
+            key={item.label}
+            className={`group flex items-center gap-2 px-1.5 md:px-3 py-1 rounded-full md:hover:bg-gray-100/50 ${location.pathname === item.href ? "text-amber-400" : ""}`}
+          >
+            <item.Icon className="size-4 transition-transform duration-300 md:group-hover:scale-110" />
+            <span className="overflow-hidden whitespace-nowrap max-w-0 opacity-0 -translate-x-1.5 transition-all duration-500 md:group-hover:max-w-[120px] md:group-hover:opacity-100 md:group-hover:translate-x-0 text-sm">
               {item.label}
             </span>
           </Link>

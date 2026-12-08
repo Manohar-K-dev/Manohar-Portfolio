@@ -80,7 +80,7 @@ const PContact = () => {
                                 </div>
                                 <a
                                     href="mailto:mano.manohar.dev@gmail.com"
-                                    className='flex items-center justify-center hover:text-amber-400 hover:border-amber-400 cursor-pointer size-10 shrink-0 text-gray-800/70 border border-gray-300 rounded-lg p-2 ml-auto transition'>
+                                    className='flex items-center justify-center md:hover:text-amber-400 md:hover:border-amber-400 cursor-pointer size-10 shrink-0 text-gray-800/70 border border-gray-300 rounded-lg p-2 ml-auto transition'>
                                     <MailPlus className='size-5' />
                                 </a>
                             </div>
@@ -95,7 +95,7 @@ const PContact = () => {
                                 </div>
                                 <a
                                     href="tel:+918270037073"
-                                    className='flex items-center justify-center hover:text-amber-400 hover:border-amber-400 cursor-pointer size-10 shrink-0 text-gray-800/70 border border-gray-300 rounded-lg p-2 ml-auto transition'>
+                                    className='flex items-center justify-center md:hover:text-amber-400 md:hover:border-amber-400 cursor-pointer size-10 shrink-0 text-gray-800/70 border border-gray-300 rounded-lg p-2 ml-auto transition'>
                                     <PhoneCall className='size-5' />
                                 </a>
                             </div>
@@ -114,7 +114,7 @@ const PContact = () => {
                                     href="https://maps.app.goo.gl/DT4HZp3UFTFyEwcT8"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className='flex items-center justify-center hover:text-amber-400 hover:border-amber-400 cursor-pointer size-10 shrink-0 text-gray-800/70 border border-gray-300 rounded-lg p-2 ml-auto transition'>
+                                    className='flex items-center justify-center md:hover:text-amber-400 md:hover:border-amber-400 cursor-pointer size-10 shrink-0 text-gray-800/70 border border-gray-300 rounded-lg p-2 ml-auto transition'>
                                     <Map className='size-5' />
                                 </a>
                             </div>

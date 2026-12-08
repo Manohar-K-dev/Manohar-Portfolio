@@ -40,10 +40,10 @@ const PHome = () => {
             <span>with clean code seamless experiences.</span>
           </p>
           <div className="flex gap-4 lg:gap-14">
-            <button className="flex items-center gap-6 hover:scale-105 text-xs md:text-base rounded-lg px-10 py-4 cursor-pointer text-white bg-amber-400 transition-all duration-300 ease-out">
+            <button className="flex items-center gap-6 md:hover:scale-105 text-xs md:text-base rounded-lg px-10 py-4 cursor-pointer text-white bg-amber-400 transition-all duration-300 ease-out">
               Hire Me <ArrowRight />
             </button>
-            <button className="flex items-center gap-6 text-xs md:text-base border rounded-lg px-10 py-4 cursor-pointer hover:text-white hover:bg-amber-400 transition-all duration-300 ease-out">
+            <button className="flex items-center gap-6 text-xs md:text-base border rounded-lg px-10 py-4 cursor-pointer md:hover:text-white md:hover:bg-amber-400 transition-all duration-300 ease-out">
               View Projects <ArrowRight />
             </button>
           </div>

@@ -44,10 +44,10 @@ const HFloatNavbar = () => {
           <a
             href={item.href}
             key={item.label}
-            className="group flex items-center gap-2 px-1.5 md:px-3 py-1 rounded-full hover:bg-gray-100/50"
+            className="group flex items-center gap-2 px-1.5 md:px-3 py-1 rounded-full md:hover:bg-gray-100/50"
           >
-            <item.Icon className="size-4 transition-transform duration-300 group-hover:scale-110" />
-            <span className="overflow-hidden whitespace-nowrap max-w-0 opacity-0 -translate-x-1.5 transition-all duration-500 group-hover:max-w-[120px] group-hover:opacity-100 group-hover:translate-x-0 text-sm">
+            <item.Icon className="size-4 transition-transform duration-300 md:group-hover:scale-110" />
+            <span className="overflow-hidden whitespace-nowrap max-w-0 opacity-0 -translate-x-1.5 transition-all duration-500 md:group-hover:max-w-[120px] md:group-hover:opacity-100 md:group-hover:translate-x-0 text-sm">
               {item.label}
             </span>
           </a>

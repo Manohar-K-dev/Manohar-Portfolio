@@ -12,7 +12,7 @@ const PCertificate = () => {
       </div>
       <div className="relative w-full flex items-center justify-center">
         {/* Previous Button */}
-        <button className="cursor-pointer absolute left-3 z-10 rounded-full bg-gray-200 p-2 hover:scale-110 transition">
+        <button className="cursor-pointer absolute left-3 z-10 rounded-full bg-gray-200 p-2 md:hover:scale-110 transition">
           <ArrowLeft size={22} />
         </button>
         {/* Certificate Image */}
@@ -28,7 +28,7 @@ const PCertificate = () => {
           />
         </a>
         {/* Next Button */}
-        <button className="cursor-pointer absolute right-3 z-10 rounded-full bg-gray-200 p-2 hover:scale-110 transition">
+        <button className="cursor-pointer absolute right-3 z-10 rounded-full bg-gray-200 p-2 md:hover:scale-110 transition">
           <ArrowRight size={22} />
         </button>
       </div>
