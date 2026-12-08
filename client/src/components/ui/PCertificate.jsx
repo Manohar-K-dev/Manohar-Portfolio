@@ -3,9 +3,9 @@ import React from "react";
 
 const PCertificate = () => {
   return (
-    <div className="w-full flex flex-col gap-6 rounded-2xl bg-white/70 p-8 shadow-[0_4px_25px_rgba(0,0,0,0.05)]">
-      <div className="space-y-1">
-        <h2 className="font-bold text-3xl text-gray-900 font-hand">
+    <div className="w-full flex flex-col gap-6 rounded-2xl bg-white/70 p-4 md:p-8 shadow-[0_4px_25px_rgba(0,0,0,0.05)]">
+      <div className="md:space-y-1">
+        <h2 className="font-bold text-2xl md:text-3xl text-gray-900 font-hand">
           Certificate
         </h2>
         <div className="w-8 border-t-2 border-amber-400"></div>

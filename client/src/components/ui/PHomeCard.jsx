@@ -3,12 +3,12 @@ import React from "react";
 
 const PHomeCard = () => {
   return (
-    <div className="relative w-full overflow-hidden select-none">
+    <div className="relative w-full md:overflow-hidden select-none">
       {/* ── Blob SVG ── */}
       <svg
         viewBox="120 0 500 480"
         xmlns="http://www.w3.org/2000/svg"
-        className="absolute inset-0 w-full h-full"
+        className="md:absolute inset-0 w-full h-full"
         aria-hidden="true"
       >
         {/* Filled peach blob */}
@@ -52,16 +52,15 @@ const PHomeCard = () => {
 
       {/* ── Code Editor Card ── */}
       <div
-        className="absolute z-10 rounded-2xl overflow-hidden"
-        style={{
-          left: "50%",
-          top: "50%",
-          transform: "translate(-42%, -52%)",
-          width: 350,
-          height: 300,
-          background: "#1e2535",
-          boxShadow: "0 18px 55px rgba(0,0,0,0.18)",
-        }}
+        className="absolute z-10 rounded-2xl overflow-hidden bg-[#1e2535] left-10 top-12 md:left-1/2 md:top-1/2 transform md:-translate-x-1/2 md:-translate-y-1/2 md:w-[350px] md:h-[300px] shadow-[0_18px_55px_rgba(0,0,0,0.18)]"
+      // md:style={{
+      //   left: "50%",
+      //   top: "50%",
+      //   transform: "translate(-42%, -52%)",
+      //   width: 350,
+      //   height: 300,
+      //   boxShadow: "0 18px 55px rgba(0,0,0,0.18)",
+      // }}
       >
         {/* macOS title bar */}
         <div
@@ -75,7 +74,7 @@ const PHomeCard = () => {
 
         {/* Code */}
         <div
-          className="px-6 py-8 text-[14px] leading-[1.8]"
+          className="px-3 py-4 md:px-6 md:py-8 text-[10px] md:text-[14px] leading-[1.8]"
           style={{ fontFamily: "'Fira Code', 'Courier New', monospace" }}
         >
           <div>
@@ -118,17 +117,17 @@ const PHomeCard = () => {
 
       {/* ── Badge: Clean Code (top-left) ── */}
       <div
-        className="absolute z-20 top-10 left-0 bg-white rounded-lg flex items-center gap-2.5 px-2 py-3 border border-gray-100"
+        className="absolute z-20 top-0 md:top-10 md:left-0 bg-white rounded-lg flex items-center gap-2.5 px-2 py-3 border border-gray-100"
         style={{ boxShadow: "0 4px 18px rgba(0,0,0,0.09)" }}
       >
-        <div className="w-8 h-8 rounded-full flex items-center bg-gray-100 justify-center shrink-0">
+        <div className="w-4 h-4 md:w-8 md:h-8 rounded-full flex items-center md:bg-gray-100 justify-center shrink-0">
           <CodeXml />
         </div>
         <div>
-          <p className="text-xs font-semibold text-gray-800 text-shadow-sm leading-tight">
+          <p className="text-[10px] md:text-xs font-semibold text-gray-800 text-shadow-sm leading-tight">
             Clean Code
           </p>
-          <p className="text-[10px] text-gray-400 leading-tight mt-0.5">
+          <p className="text-[8px] text-gray-400 leading-tight mt-0.5">
             Better Solutions
           </p>
         </div>
@@ -136,19 +135,19 @@ const PHomeCard = () => {
 
       {/* ── Badge: Fast Performance (bottom-right) ── */}
       <div
-        className="absolute z-20 bottom-10 right-0 bg-white rounded-lg flex items-center gap-2.5 px-3 py-2 border border-gray-100"
+        className="absolute z-20 bottom-0 md:bottom-10 right-0 bg-white rounded-lg flex items-center gap-2.5 px-3 py-2 border border-gray-100"
         style={{
           boxShadow: "0 4px 18px rgba(0,0,0,0.09)",
         }}
       >
-        <div className="w-8 h-8 rounded-full flex items-center bg-gray-100 justify-center shrink-0">
+        <div className="w-4 h-4 md:w-8 md:h-8 rounded-full flex items-center md:bg-gray-100 justify-center shrink-0">
           <Zap />
         </div>
         <div>
-          <p className="text-xs font-semibold text-gray-800 text-shadow-sm leading-tight">
+          <p className="text-[10px] md:text-xs font-semibold text-gray-800 text-shadow-sm leading-tight">
             Fast Performance
           </p>
-          <p className="text-[10px] text-gray-400 leading-tight mt-0.5">
+          <p className="text-[8px] md:text-[10px] text-gray-400 leading-tight mt-0.5">
             Great Experience
           </p>
         </div>
